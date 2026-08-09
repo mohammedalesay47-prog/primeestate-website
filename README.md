@@ -19,7 +19,9 @@ A modern responsive real estate website built using HTML, CSS and JavaScript.
 
 ## Live Demo
 
-Coming Soon
+My Live Demo link:
+https://mohammedalesay47
+prog.github.io/primeestate-website/
 
 ## Author
 
